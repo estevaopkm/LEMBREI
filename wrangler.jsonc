@@ -1,0 +1,10 @@
+{
+  "name": "lembrei",
+  "main": "ponte.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "ai": { "binding": "AI" },
+  "durable_objects": { "bindings": [{ "name": "CADERNO", "class_name": "Caderno" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Caderno"] }],
+  "observability": { "enabled": true }
+}

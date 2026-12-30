@@ -1,0 +1,45 @@
+LEMBREI
+Você fala, ele organiza, você não esquece.
+
+COMO USAR
+Toque no microfone e fale do seu jeito. Pode dizer vários lembretes de uma vez.
+Confira o que ele entendeu e toque em Guardar.
+O que não tem data fica em Ideias. Em Foto, fotografe e fale o recado.
+No aviso: Já fiz, Daqui a 2 horas, ou toque para ver as outras opções.
+Os avisos padrão são 24 h, 12 h, 1 h antes e na hora. Mude em Ajustes ou em cada lembrete.
+
+VER NO COMPUTADOR
+Extraia o zip e abra o index.html no Chrome ou no Edge.
+Para o celular e os avisos, publique como abaixo.
+
+1. PUBLICAR O APP (uma vez, igual ao FusionCheck Record)
+  1. Em github.com, crie um repositório público chamado lembrei.
+  2. Extraia o zip e envie todos os arquivos soltos. O index.html fica na raiz.
+  3. Em Settings > Pages, escolha Deploy from a branch, main, / (root) e salve.
+O endereço fica: https://SEU-USUARIO.github.io/lembrei/
+O repositório contém só o programa. Seus lembretes não vão para ele.
+
+2. INSTALAR NO CELULAR
+  Android: abra o endereço no Chrome > menu de três pontos > Instalar app.
+  iPhone: abra no Safari > Compartilhar > Adicionar à Tela de Início.
+Abra pelo ícone novo e aceite os avisos.
+
+3. LIGAR A PONTE (uma vez, uns 5 minutos)
+A ponte toca os avisos com o app fechado, transcreve a voz no iPhone e sincroniza os aparelhos.
+Usa o plano gratuito do Cloudflare.
+  1. Crie uma conta em dash.cloudflare.com.
+  2. Workers & Pages > Create application > GitHub. Autorize e escolha o repositório lembrei.
+  3. Mantenha o nome lembrei e toque em Save and Deploy.
+  4. Abra o endereço que aparece no fim (termina em .workers.dev) e copie.
+  5. No app: Ajustes > Ponte. Cole o endereço, crie uma senha e toque em Conectar.
+  6. Aceite os avisos e use Tocar um aviso agora para conferir.
+Faça o item 5 logo depois do 4: a primeira senha digitada passa a ser a dona da ponte.
+Em outro aparelho, use o mesmo endereço e a mesma senha.
+
+SE O AVISO NÃO CHEGAR
+  Android: Ajustes do celular > Apps > Lembrei (ou Chrome) > Bateria > Sem restrições.
+  iPhone: Ajustes > Notificações > Lembrei > Permitir. Precisa do iOS 16.4 ou mais novo.
+  Confira também o modo Não perturbe ou Foco.
+
+ATUALIZAR
+Envie os arquivos novos ao mesmo repositório. O app e a ponte se atualizam sozinhos.
